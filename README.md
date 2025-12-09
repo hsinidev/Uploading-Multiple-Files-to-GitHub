@@ -1,5 +1,11 @@
 # 📤 Uploading Multiple Files to GitHub: A Troubleshooting Guide
 
+<div align="center">
+
+**🌐 Website:** [doodax.com](https://doodax.com) | **📧 Email:** [hsini.web@gmail.com](mailto:hsini.web@gmail.com)
+
+</div>
+
 > [!NOTE]
 > **Context:** When uploading a large number of files (over 100) to GitHub, you cannot use the standard web interface. You must use Git from your command line interface (CLI).
 
